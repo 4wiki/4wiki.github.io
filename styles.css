@@ -791,7 +791,7 @@ h2 {
 	figcaption {
 		margin-top: 6px;
 		color: var(--on-surface-variant);
-		font-size: 0.75rem;
+		font-size: 0.85rem;
 	}
 
 	&:last-child {

@@ -106,7 +106,7 @@ body {
 }
 
 true {
-	-webkit-text-stroke: 0.5rem var(--on-primary);
+	-webkit-text-stroke: 0.5rem var(--primary-container);
 	paint-order: stroke fill;
 	position: relative;
 	display: inline-block;
@@ -120,7 +120,7 @@ true {
 	}
 
 	&::before {
-		-webkit-text-stroke: 1rem var(--primary-container);
+		-webkit-text-stroke: 0.5rem var(--on-primary);
 		/* Must be thicker than the 8px stroke above */
 		z-index: -1;
 	}

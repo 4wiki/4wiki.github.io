@@ -51,7 +51,9 @@
 	/* Scrollspy */
 	const navLinks = $$(".nav-links a");
 	const spySections = navLinks
-		.map((link) => $(link.getAttribute("href")))
+		.map((link) => link.getAttribute("href"))
+		.filter((href) => href && href.startsWith("#"))
+		.map((href) => $(href))
 		.filter(Boolean);
 
 	if ("IntersectionObserver" in window && spySections.length) {

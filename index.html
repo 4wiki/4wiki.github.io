@@ -11,7 +11,7 @@
 	<meta property="og:title" content="4wiki: wiki lookups for Discord">
 	<meta property="og:description"
 		content="Type [[Page]] in Discord and 4wiki replies with the wiki extract. Free and open source.">
-	<meta name="theme-color" content="#0f141c">
+	<meta name="theme-color" content="#1b110c">
 	<link rel="icon" type="image/png" href="assets/images/bot.png">
 	<link rel="preconnect" href="https://fonts.googleapis.com">
 	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -51,6 +51,8 @@
 					<li><a href="#commands" class="btn btn--nobg">Commands</a></li>
 					<li><a href="#setup" class="btn btn--nobg">Setup</a></li>
 					<li><a href="#faq" class="btn btn--nobg">FAQ</a></li>
+					<li><a href="https://dsc.gg/4wiki" class="btn btn--nobg" target="_blank" rel="noopener">Support<span class="icon ext-icon" aria-hidden="true">open_in_new</span></a>
+					</li>
 				</ul>
 				<div class="nav-actions">
 					<a class="btn btn--icon btn--nobg"
@@ -60,7 +62,7 @@
 						</svg></a>
 					<a class="btn btn--filled"
 						href="https://discord.com/oauth2/authorize?client_id=1472272697798037524" target="_blank"
-						rel="noopener">Add to Discord</a>
+						rel="noopener">Add to Discord<span class="icon ext-icon" aria-hidden="true">open_in_new</span></a>
 				</div>
 			</nav>
 		</div>
@@ -75,7 +77,7 @@
 				<div class="hero-actions">
 					<a class="btn btn--filled"
 						href="https://discord.com/oauth2/authorize?client_id=1472272697798037524" target="_blank"
-						rel="noopener">Add to Discord</a>
+						rel="noopener">Add to Discord<span class="icon ext-icon" aria-hidden="true">open_in_new</span></a>
 					<a class="btn btn--icon"
 						href="https://github.com/conecorpwiki/wikiguy/tree/combined" target="_blank" rel="noopener"
 						aria-label="4wiki on GitHub"><svg class="icon-svg" aria-hidden="true">
@@ -104,7 +106,7 @@
 						<span class="avatar avatar--baby"></span>
 						<div class="msg-body">
 							<p class="msg-head"><b>you</b></p>
-							<p>take a look at the <mark data-tooltip-trigger data-tooltip="Double brackets look up a page on the configured wiki.">[[Chicken]]</mark> article</p>
+							<p>its obvious the <mark data-tooltip-trigger data-tooltip="Double brackets look up a page on the configured wiki.">[[Chicken]]</mark> came before the egg</p>
 						</div>
 					</div>
 					<div class="msg">
@@ -142,7 +144,7 @@
 						<code>[[Page]]</code> in chat. Interwiki prefixes and template transclusions resolve through
 						MediaWiki.</p>
 					<div class="syntax">
-						<code tabindex="0" aria-describedby="site-tooltip" data-tooltip-trigger data-tooltip="Double brackets look up a page on the configured wiki.">[[Chicken]]</code><code tabindex="0" aria-describedby="site-tooltip" data-tooltip-trigger data-tooltip="Curly brackets search the Template namespace.">{{Infobox}}</code><code tabindex="0" aria-describedby="site-tooltip" data-tooltip-trigger data-tooltip="An interwiki prefix points to another wiki.">[[w:Egg]]</code></div>
+						<code tabindex="0" aria-describedby="site-tooltip" data-tooltip-trigger data-tooltip="Double brackets look up a page on the configured wiki.">[[Chicken]]</code><code tabindex="0" aria-describedby="site-tooltip" data-tooltip-trigger data-tooltip="Curly brackets search the Template namespace.">{{Evolution}}</code><code tabindex="0" aria-describedby="site-tooltip" data-tooltip-trigger data-tooltip="An interwiki prefix points to another wiki.">[[w:Egg]]</code></div>
 				</article>
 				<article class="tile tile--setup">
 					<span class="icon" aria-hidden="true">⚙️</span>
@@ -205,39 +207,39 @@
 			<ul class="command-list" data-command-list>
 				<li class="command" data-command data-category="wiki" data-name="wiki"><code
 						class="command-name">/wiki</code>
-					<p class="command-desc">Look up a page on a configured wiki and post its extract.</p>
+					<p class="command-desc">Look up a page on a configured wiki and post its extract</p>
 				</li>
 				<li class="command" data-command data-category="wiki" data-name="parse"><code
 						class="command-name">/parse</code>
-					<p class="command-desc">Parse wiki syntax into a page embed.</p>
+					<p class="command-desc">Parse wiki syntax into a page embed</p>
 				</li>
 				<li class="command" data-command data-category="wiki" data-name="user"><code
 						class="command-name">/user</code>
-					<p class="command-desc">Show a wiki user profile.</p>
+					<p class="command-desc">Show a wiki user profile</p>
 				</li>
 				<li class="command" data-command data-category="wiki" data-name="random"><code
 						class="command-name">/random</code>
-					<p class="command-desc">Pull a random page from the wiki.</p>
+					<p class="command-desc">Pull a random page from the wiki</p>
 				</li>
 				<li class="command" data-command data-category="community" data-name="contribs"><code
 						class="command-name">/contribs</code>
-					<p class="command-desc">Contribution score leaderboards.</p>
+					<p class="command-desc">Contribution score leaderboards</p>
 				</li>
-				<li class="command" data-command data-category="community" data-name="speedrun"><code
+				<!-- <li class="command" data-command data-category="community" data-name="speedrun"><code
 						class="command-name">/speedrun</code>
-					<p class="command-desc">Speedrun leaderboards. Exclusively for CONECORP and tagging.wiki.</p>
+					<p class="command-desc">Speedrun leaderboards. Exclusively for CONECORP and tagging.wiki</p>
 				</li>
 				<li class="command" data-command data-category="community" data-name="cosmetic"><code
 						class="command-name">/cosmetic</code>
-					<p class="command-desc">Cosmetics. Exclusively for tagging.wiki.</p>
-				</li>
-				<li class="command" data-command data-category="admin" data-name="admin"><code
-						class="command-name">/setup</code>
-					<p class="command-desc">Administrative commands for the bot.</p>
+					<p class="command-desc">Cosmetics. Exclusively for tagging.wiki</p>
 				</li>
 				<li class="command" data-command data-category="admin" data-name="upload"><code
 						class="command-name">/upload</code>
 					<p class="command-desc">Upload files to the wiki. Exclusively for the Official DOORS Wiki.</p>
+				</li> -->
+				<li class="command" data-command data-category="admin" data-name="admin"><code
+						class="command-name">/setup</code>
+					<p class="command-desc">Administrative commands for the bot</p>
 				</li>
 			</ul>
 
@@ -257,13 +259,12 @@
 					setting.</p>
 				<ul class="check-list">
 					<li><span class="icon" aria-hidden="true">check</span>Profile, command toggles and feature toggles
-						in one private panel.</li>
+						in one private panel</li>
 					<li><span class="icon" aria-hidden="true">check</span>Wikis and channel maps edited server by
-						server.</li>
-					<li><span class="icon" aria-hidden="true">check</span><span>Export and import configuration as a
-						<code>WGC1</code> code.</span></li>
+						server</li>
+					<li><span class="icon" aria-hidden="true">check</span>Export and import configuration with a few clicks</li>
 					<li><span class="icon" aria-hidden="true">check</span>Settings saved with automatic backups and safe
-						restores.</li>
+						restores</li>
 				</ul>
 				<a class="btn"
 					href="https://github.com/conecorpwiki/wikiguy#per-server-configuration-setup" target="_blank"
@@ -370,7 +371,7 @@
 			<div class="cta-actions">
 				<a class="btn btn--filled"
 					href="https://discord.com/oauth2/authorize?client_id=1472272697798037524" target="_blank"
-					rel="noopener">Add to Discord</a>
+					rel="noopener">Add to Discord<span class="icon ext-icon" aria-hidden="true">open_in_new</span></a>
 				<a class="btn"
 					href="https://github.com/conecorpwiki/wikiguy/tree/combined" target="_blank" rel="noopener">View
 					source</a>
@@ -379,18 +380,24 @@
 	</main>
 
 	<footer class="site-footer">
-		<a class="brand" href="#top">4wiki</a>
+		<a class="brand brand--footer" href="#top"><img class="brand-avatar" src="assets/images/bot.png" alt="" width="28"
+				height="28">4wiki</a>
 		<nav class="footer-links" aria-label="Footer">
-			<a href="#features">Features</a>
-			<a href="#commands">Commands</a>
-			<a href="#setup">Setup</a>
-			<a href="#faq">FAQ</a>
-			<a href="https://github.com/conecorpwiki/wikiguy/tree/combined" target="_blank" rel="noopener">GitHub</a>
+			<a class="btn" href="#features">Features</a>
+			<a class="btn" href="#commands">Commands</a>
+			<a class="btn" href="#setup">Setup</a>
+			<a class="btn" href="#faq">FAQ</a>
+			<a class="btn" href="https://dsc.gg/4wiki" target="_blank" rel="noopener">Support<span class="icon ext-icon" aria-hidden="true">open_in_new</span></a>
+			<a class="btn btn--icon" href="https://github.com/conecorpwiki/wikiguy/tree/combined" target="_blank"
+				rel="noopener" aria-label="4wiki on GitHub"><svg class="icon-svg" aria-hidden="true">
+					<use href="#gh" />
+				</svg></a>
 		</nav>
 		<p class="footer-note">© <span data-year>2026</span> <true>4wiki</true>. Not affiliated with Discord or MediaWiki.</p>
 	</footer>
 
-	<div class="status-badge" role="status" data-status-badge data-state="up">
+	<div class="status-badge" role="status" data-status-badge data-state="up" tabindex="0" aria-describedby="site-tooltip"
+		data-tooltip-trigger data-tooltip="Yes this is a live status. You actually need to trust me on this one">
 		<span class="status-dot" aria-hidden="true"></span>
 		<span class="status-label" data-status-label>All systems operational</span>
 	</div>

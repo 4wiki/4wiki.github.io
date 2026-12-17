@@ -1,0 +1,371 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>4wiki: wiki lookups for Discord</title>
+	<meta name="description"
+		content="4wiki is a free, open source Discord bot for CONECORP wikis. Type [[Page]] in chat and get the page extract, with per-server setup and background watchers.">
+	<meta property="og:type" content="website">
+	<meta property="og:title" content="4wiki: wiki lookups for Discord">
+	<meta property="og:description"
+		content="Type [[Page]] in Discord and 4wiki replies with the wiki extract. Free and open source.">
+	<meta name="theme-color" content="#101418">
+	<link rel="icon" type="image/png" href="assets/images/bot.png">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link rel="stylesheet"
+		href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:ROND,wght@100,400..700&family=JetBrains+Mono:wght@400;500&display=swap">
+	<link rel="stylesheet"
+		href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,400,0..1,0&icon_names=auto_stories,bolt,check,close,group,menu,open_in_new,search,terminal&display=swap">
+	<link rel="stylesheet" href="styles.css">
+	<script src="assets/vendor/floating-ui.core.umd.min.js" defer></script>
+	<script src="assets/vendor/floating-ui.dom.umd.min.js" defer></script>
+	<script src="script.js" defer></script>
+	<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+	<script src="https://cdn.jsdelivr.net/npm/@twemoji/api@latest/dist/twemoji.min.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+	<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+		<symbol id="gh" viewBox="0 0 24 24">
+			<path fill="currentColor"
+				d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" />
+		</symbol>
+	</svg>
+
+	<a class="skip-link" href="#main">Skip to content</a>
+
+	<header class="site-header" data-header>
+		<div class="header-inner">
+			<a class="brand" href="#top">4wiki</a>
+			<button class="nav-toggle btn btn--icon" type="button" aria-expanded="false" aria-controls="nav-menu"
+				aria-label="Open menu" data-nav-toggle>
+				<span class="icon nav-icon-open" aria-hidden="true">menu</span>
+				<span class="icon nav-icon-close" aria-hidden="true">close</span>
+			</button>
+			<nav class="nav" id="nav-menu" aria-label="Primary" data-nav-menu>
+				<ul class="nav-links">
+					<li><a href="#features" class="btn btn--nobg">Features</a></li>
+					<li><a href="#commands" class="btn btn--nobg">Commands</a></li>
+					<li><a href="#setup" class="btn btn--nobg">Setup</a></li>
+					<li><a href="#faq" class="btn btn--nobg">FAQ</a></li>
+				</ul>
+				<div class="nav-actions">
+					<a class="btn btn--icon btn--nobg"
+						href="https://github.com/conecorpwiki/wikiguy/tree/combined" target="_blank" rel="noopener"
+						aria-label="4wiki on GitHub"><svg class="icon-svg" aria-hidden="true">
+							<use href="#gh" />
+						</svg></a>
+					<a class="btn btn--filled"
+						href="https://discord.com/oauth2/authorize?client_id=1472272697798037524" target="_blank"
+						rel="noopener">Add to Discord</a>
+				</div>
+			</nav>
+		</div>
+	</header>
+
+	<main id="main" tabindex="-1">
+		<section class="hero" id="top" aria-labelledby="hero-title">
+			<div class="hero-copy">
+				<h1 id="hero-title">Discord bot 4 <true data-text="cool">cool</true> wikis</h1>
+				<p class="lead">4wiki turns <code>[[Page]]</code> and <code>{{Template}}</code> in chat into a clean
+					page extract. It is free, open source and set up separately for each server.</p>
+				<div class="hero-actions">
+					<a class="btn btn--filled"
+						href="https://discord.com/oauth2/authorize?client_id=1472272697798037524" target="_blank"
+						rel="noopener">Add to Discord</a>
+					<a class="btn btn--icon"
+						href="https://github.com/conecorpwiki/wikiguy/tree/combined" target="_blank" rel="noopener"
+						aria-label="4wiki on GitHub"><svg class="icon-svg" aria-hidden="true">
+							<use href="#gh" />
+						</svg></a>
+				</div>
+				<div class="hero-secondary">
+					<a class="btn"
+						href="https://github.com/conecorpwiki/wikiguy#per-server-configuration-setup" target="_blank"
+						rel="noopener"><span class="icon" aria-hidden="true">auto_stories</span>Setup guide</a>
+				</div>
+				<p class="hero-note">Self-hosting needs Node.js 17.3 or newer.</p>
+			</div>
+
+			<div class="hero-right">
+				<div class="cool-thing-wrapper">
+					<div class="cool-thing">
+						<div class="avatar--bot--wrapper">
+							<div class="avatar--bot"></div>
+						</div>
+					</div>
+				</div>
+
+				<div class="chat" aria-hidden="true">
+					<div class="msg">
+						<span class="avatar avatar--baby"></span>
+						<div class="msg-body">
+							<p class="msg-head"><b>babeh</b></p>
+							<p>take a look at the <mark data-tooltip-trigger data-tooltip="Double brackets look up a page on the configured wiki.">[[Chicken]]</mark> article</p>
+						</div>
+					</div>
+					<div class="msg">
+						<span class="avatar avatar--bot"></span>
+						<div class="msg-body">
+							<p class="msg-head"><b>4wiki</b><span class="bot-badge">APP</span></p>
+							<div class="embed">
+								<div class="embed-row">
+									<div class="embed-content">
+										<p class="embed-desc"><strong class="embed-link">Chicken</strong> is a domesticated
+											bird kept for its eggs and meat. This extract comes from the wiki page, with a
+											link back to the source.</p>
+										<span class="embed-button"><span class="embed-button-emoji" data-tooltip-trigger data-tooltip="Emojis can be configured by setting the emoji ID in the wiki configuration: emoji: 0000000000" aria-hidden="true">🐔</span>Chicken<span
+												class="icon" aria-hidden="true">open_in_new</span></span>
+									</div>
+									<div class="embed-thumb-wrap">
+										<!-- Thumbnail: Chicken.png by Splatched, Untitled Farming Game Wiki, CC BY-NC-SA 4.0 -->
+										<img class="embed-thumb" src="assets/images/chicken.png" alt="" width="96" height="96">
+										<span class="alt-badge" data-tooltip-trigger data-tooltip="ALT shows the caption of the image from the gallery on the wiki page." aria-hidden="true">ALT</span>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="section" id="features" aria-labelledby="features-title">
+			<h2 id="features-title">What's inside</h2>
+			<div class="bento">
+				<article class="tile tile--wide tile--lookups">
+					<h3>Lookups, inline or by command</h3>
+					<p>Use <code>/wiki</code> to post an extract from any wiki your server has configured, or just type
+						<code>[[Page]]</code> in chat. Interwiki prefixes and template transclusions resolve through
+						MediaWiki.</p>
+					<div class="syntax">
+						<code tabindex="0" aria-describedby="site-tooltip" data-tooltip-trigger data-tooltip="Double brackets look up a page on the configured wiki.">[[Chicken]]</code><code tabindex="0" aria-describedby="site-tooltip" data-tooltip-trigger data-tooltip="Curly brackets search the Template namespace.">{{Infobox}}</code><code tabindex="0" aria-describedby="site-tooltip" data-tooltip-trigger data-tooltip="An interwiki prefix points to another wiki.">[[w:Egg]]</code></div>
+				</article>
+				<article class="tile tile--setup">
+					<span class="icon" aria-hidden="true">⚙️</span>
+					<h3>Per-server setup</h3>
+					<p><code>/setup</code> edits the profile, commands, features, wikis and speedrun presets for one
+						server at a time.</p>
+				</article>
+				<!-- dont include this <article class="tile">
+					<span class="icon" aria-hidden="true">bolt</span>
+					<h3>Speedrun presets</h3>
+					<p>CONECORP and untitled tag game presets group their subcommands. Each server can turn them on or
+						off.</p>
+				</article> -->
+				<article class="tile tile--trackers">
+					<span class="icon" aria-hidden="true">🗓️</span>
+					<h3>Roblox trackers</h3>
+					<p>Visit and experience-event trackers post to the channels you pick, with ping roles per channel.
+					</p>
+				</article>
+				<!-- <article class="tile">
+					<span class="icon" aria-hidden="true">visibility</span>
+					<h3>Uploads and watchers</h3>
+					<p><code>/upload</code> sends files to the wiki. Deletion and talk-page watchers report changes as
+						they happen.</p>
+				</article> -->
+			</div>
+		</section>
+
+		<section class="section" id="commands" aria-labelledby="commands-title">
+			<h2 id="commands-title">Commands</h2>
+			<p class="section-sub">Registered per server, so a server only sees what it turned on.</p>
+
+			<div class="command-toolbar">
+				<div class="search-field">
+					<span class="icon" aria-hidden="true">search</span>
+					<input type="search" id="command-search" placeholder="Search commands" aria-label="Search commands"
+						autocomplete="off" data-command-search>
+					<kbd aria-hidden="true">/</kbd>
+				</div>
+				<div class="filter-chips" role="group" aria-label="Filter commands by category">
+					<button class="chip is-selected" type="button" data-filter="all" aria-pressed="true">All</button>
+					<button class="chip" type="button" data-filter="wiki" aria-pressed="false">Wiki</button>
+					<button class="chip" type="button" data-filter="community" aria-pressed="false">Community</button>
+					<button class="chip" type="button" data-filter="admin" aria-pressed="false">Admin</button>
+				</div>
+			</div>
+
+			<ul class="command-list" data-command-list>
+				<li class="command" data-command data-category="wiki" data-name="wiki"><code
+						class="command-name">/wiki</code>
+					<p class="command-desc">Look up a page on a configured wiki and post its extract.</p>
+				</li>
+				<li class="command" data-command data-category="wiki" data-name="parse"><code
+						class="command-name">/parse</code>
+					<p class="command-desc">Parse wiki syntax into a page embed.</p>
+				</li>
+				<li class="command" data-command data-category="wiki" data-name="user"><code
+						class="command-name">/user</code>
+					<p class="command-desc">Show a wiki user profile.</p>
+				</li>
+				<li class="command" data-command data-category="wiki" data-name="random"><code
+						class="command-name">/random</code>
+					<p class="command-desc">Pull a random page from the wiki.</p>
+				</li>
+				<li class="command" data-command data-category="community" data-name="contribs"><code
+						class="command-name">/contribs</code>
+					<p class="command-desc">Contribution score leaderboards.</p>
+				</li>
+				<li class="command" data-command data-category="community" data-name="speedrun"><code
+						class="command-name">/speedrun</code>
+					<p class="command-desc">Speedrun leaderboards. Exclusively for CONECORP and tagging.wiki.</p>
+				</li>
+				<li class="command" data-command data-category="community" data-name="cosmetic"><code
+						class="command-name">/cosmetic</code>
+					<p class="command-desc">Cosmetics. Exclusively for tagging.wiki.</p>
+				</li>
+				<li class="command" data-command data-category="admin" data-name="admin"><code
+						class="command-name">/setup</code>
+					<p class="command-desc">Administrative commands for the bot.</p>
+				</li>
+				<li class="command" data-command data-category="admin" data-name="upload"><code
+						class="command-name">/upload</code>
+					<p class="command-desc">Upload files to the wiki. Exclusively for the Official DOORS Wiki.</p>
+				</li>
+			</ul>
+
+			<p class="command-empty" data-command-empty hidden>No commands match. Try a shorter search or clear the
+				filters.</p>
+			<div class="command-footer">
+				<p class="command-count" aria-live="polite" data-command-count>9 commands</p>
+				<button class="btn btn--sm" type="button" data-command-reset hidden>Clear
+					filters</button>
+			</div>
+		</section>
+
+		<section class="section setup" id="setup" aria-labelledby="setup-title">
+			<div>
+				<h2 id="setup-title">One panel per server</h2>
+				<p class="section-sub">A newly added server only sees <code>/setup</code> until it saves its first
+					setting.</p>
+				<ul class="check-list">
+					<li><span class="icon" aria-hidden="true">check</span>Profile, command toggles and feature toggles
+						in one private panel.</li>
+					<li><span class="icon" aria-hidden="true">check</span>Wikis and channel maps edited server by
+						server.</li>
+					<li><span class="icon" aria-hidden="true">check</span>Export and import configuration as a
+						<code>WGC1</code> code.</li>
+					<li><span class="icon" aria-hidden="true">check</span>Settings saved with automatic backups and safe
+						restores.</li>
+				</ul>
+				<a class="btn"
+					href="https://github.com/conecorpwiki/wikiguy#per-server-configuration-setup" target="_blank"
+					rel="noopener">Read the setup guide</a>
+			</div>
+			<div class="setup-panel" aria-hidden="true">
+				<div class="panel-head"><span class="avatar avatar--bot"></span><span
+						class="panel-identity"><code class="panel-badge">/setup</code><span>Wiki Makers Club</span></span></div>
+				<img src="assets/images/examples/only-setup-panel.png"
+						alt="The /setup panel in Discord, listing profile, wiki configuration, commands and feature toggles"
+						width="300" loading="lazy" decoding="async"
+						style="background: #04050c">
+			</div>
+		</section>
+
+		<section class="section" id="examples" aria-labelledby="examples-title">
+			<h2 id="examples-title">In Discord</h2>
+			<p class="section-sub">Five moments from the wiki, as it appears in Discord</p>
+			<div class="examples">
+				<figure class="example">
+					<img src="assets/images/examples/death-effects.png"
+						alt="4wiki replying in Discord with a Death Effects wiki extract, a thumbnail and a Death Effects button"
+						width="1683" height="759" loading="lazy" decoding="async">
+					<figcaption>Wiki reply</figcaption>
+				</figure>
+				<figure class="example">
+					<img src="assets/images/examples/template-stub.png"
+						alt="4wiki replying in Discord with a Template:Stub button"
+						width="1758" height="706" loading="lazy" decoding="async">
+					<figcaption>Template button</figcaption>
+				</figure>
+				<figure class="example">
+					<img src="assets/images/examples/worlds.png"
+						alt="4wiki replying in Discord with a Worlds wiki extract, a thumbnail and a Worlds button"
+						width="1683" height="759" loading="lazy" decoding="async">
+					<figcaption>Worlds reply</figcaption>
+				</figure>
+				<figure class="example">
+					<img src="assets/images/examples/setup-panel.png"
+						alt="The /setup panel in Discord, listing profile, wiki configuration, commands and feature toggles"
+						width="1111" height="792" loading="lazy" decoding="async"
+						style="background: #04050c">
+					<figcaption>Setup panel</figcaption>
+				</figure>
+				<figure class="example">
+					<img src="assets/images/examples/media-gallery.png"
+						alt="A 4wiki media gallery in Discord with four images marked ALT and a tooltip showing alt text"
+						width="1160" height="792" loading="lazy" decoding="async">
+					<figcaption>Media gallery</figcaption>
+				</figure>
+			</div>
+		</section>
+
+		<section class="section" id="faq" aria-labelledby="faq-title">
+			<h2 id="faq-title">Questions</h2>
+			<div class="faq-list">
+				<details class="faq">
+					<summary>Is 4wiki free?<span class="faq-icon" aria-hidden="true"></span></summary>
+					<p>Yes. It is open source on GitHub and free to use. You can invite the public bot or host it
+						yourself.</p>
+				</details>
+				<details class="faq">
+					<summary>How do I add it to my server?<span class="faq-icon" aria-hidden="true"></span></summary>
+					<p>Use the Add to Discord button to open the invite. If you are self-hosting, you need a
+						Discord application and bot token.</p>
+				</details>
+				<details class="faq">
+					<summary>Which wikis are supported?<span class="faq-icon" aria-hidden="true"></span></summary>
+					<p>Any MediaWiki wiki you configure. Built-in wikis are defined in <code>config.js</code>, and a
+						server can add its own in <code>/setup</code>.</p>
+				</details>
+				<details class="faq">
+					<summary>Can I run it myself?<span class="faq-icon" aria-hidden="true"></span></summary>
+					<p>Yes. Clone the repository, run <code>npm install</code>, put your bot token in <code>.env</code>,
+						then run <code>npm start</code>. Node.js 17.3 or newer is required.</p>
+				</details>
+				<details class="faq">
+					<summary>Where do I get help?<span class="faq-icon" aria-hidden="true"></span></summary>
+					<p>Join the Discord server on <a href="https://discord.gg/4wiki" target="_blank" rel="noopener">discord.gg/4wiki</a>.</p>
+				</details>
+			</div>
+		</section>
+
+		<section class="cta" aria-labelledby="cta-title">
+			<h2 id="cta-title">Add 4wiki to your server 🥺</h2>
+			<div class="cta-actions">
+				<a class="btn btn--filled"
+					href="https://discord.com/oauth2/authorize?client_id=1472272697798037524" target="_blank"
+					rel="noopener">Add to Discord</a>
+				<a class="btn"
+					href="https://github.com/conecorpwiki/wikiguy/tree/combined" target="_blank" rel="noopener">View
+					source</a>
+			</div>
+		</section>
+	</main>
+
+	<footer class="site-footer">
+		<a class="brand" href="#top">4wiki</a>
+		<nav class="footer-links" aria-label="Footer">
+			<a href="#features">Features</a>
+			<a href="#commands">Commands</a>
+			<a href="#setup">Setup</a>
+			<a href="#faq">FAQ</a>
+			<a href="https://github.com/conecorpwiki/wikiguy/tree/combined" target="_blank" rel="noopener">GitHub</a>
+		</nav>
+		<p class="footer-note">© <span data-year>2026</span> 4wiki. Not affiliated with Discord or MediaWiki. hooray!.</p>
+	</footer>
+
+	<div class="status-badge" role="status" data-status-badge data-state="up">
+		<span class="status-dot" aria-hidden="true"></span>
+		<span class="status-label" data-status-label>All systems operational</span>
+	</div>
+
+	<div class="tooltip" id="site-tooltip" role="tooltip" data-tooltip-bubble></div>
+</body>
+
+</html>

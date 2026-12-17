@@ -495,10 +495,12 @@ h1 {
 	width: calc(100% + 24px);
 	transform: translateX(-24px);
 	transition: .25s opacity, .25s transform, .25s filter;
-}
 
-.chat:hover {
-	transform: scale(1.05);
+	@media screen and (hover: hover) {
+		&:hover {
+			transform: scale(1.05);
+		}
+	}
 }
 
 .msg {
@@ -1301,7 +1303,8 @@ body {
 	}
 
 	.bento {
-		grid-template-columns: repeat(2, minmax(0, 1fr));
+		display: flex;
+		flex-flow: row wrap;
 	}
 
 	.tile,
@@ -1312,6 +1315,23 @@ body {
 
 	.tile--wide {
 		grid-column: span 2;
+	}
+
+	.hero-right {
+		max-width: 100%;
+		display: block;
+
+		.cool-thing-wrapper {
+			display: none;
+		}
+
+		.chat {
+			width: 100%;
+			margin: auto;
+			padding: 2rem 1rem;
+			transform: unset;
+			overflow: auto;
+		}
 	}
 }
 
@@ -1332,9 +1352,7 @@ body {
 		padding: 1rem;
 		border: 1px solid var(--glass-line);
 		border-radius: var(--r-xl);
-		background: color-mix(in srgb, var(--sc-high) 82%, transparent);
-		backdrop-filter: blur(20px) saturate(140%);
-		-webkit-backdrop-filter: blur(20px) saturate(140%);
+		background: var(--sc-high);
 	}
 
 	.nav.is-open {

@@ -1,16 +1,16 @@
-# Compiled class file
+# compiled class files
 *.class
 
-# Log file
+# log files
 *.log
 
-# BlueJ files
+# bluej files
 *.ctxt
 
-# Mobile Tools for Java (J2ME)
+# mobile tools for java (j2me)
 .mtj.tmp/
 
-# Package Files #
+# package files
 *.jar
 *.war
 *.nar
@@ -19,6 +19,6 @@
 *.tar.gz
 *.rar
 
-# virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
+# vm crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
 hs_err_pid*
 replay_pid*

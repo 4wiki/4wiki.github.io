@@ -22,13 +22,13 @@
 	font-display: swap;
 }
 
-/* 4wiki color system: Material 3 dark scheme.
-   Seed #d2691e (autumn orange), SchemeContent, standard contrast.
-   Roles are generated with Material Color Utilities; components use roles, not literals. */
+/* 4wiki color system: material 3 dark scheme.
+   seed #d2691e (autumn orange), schemeContent, standard contrast.
+   roles come from material color utilities; components use roles, not literals. */
 :root {
 	color-scheme: dark;
 
-	/* Accent roles */
+	/* accent roles */
 	--md-sys-color-primary: #ffb68d;
 	--md-sys-color-on-primary: #532200;
 	--md-sys-color-primary-container: #df7328;
@@ -46,7 +46,7 @@
 	--md-sys-color-error-container: #93000a;
 	--md-sys-color-on-error-container: #ffdad6;
 
-	/* Surface roles */
+	/* surface roles */
 	--md-sys-color-background: #1b110c;
 	--md-sys-color-on-background: #f2dfd5;
 	--md-sys-color-surface: #1b110c;
@@ -69,7 +69,7 @@
 	--md-sys-color-scrim: #000000;
 	--md-sys-color-surface-tint: #ffb68d;
 
-	/* Fixed accent roles */
+	/* fixed accent roles */
 	--md-sys-color-primary-fixed: #ffdbc9;
 	--md-sys-color-primary-fixed-dim: #ffb68d;
 	--md-sys-color-on-primary-fixed: #321200;
@@ -83,7 +83,7 @@
 	--md-sys-color-on-tertiary-fixed: #1c1d00;
 	--md-sys-color-on-tertiary-fixed-variant: #484a00;
 
-	/* Short aliases used across this stylesheet */
+	/* short aliases used across this stylesheet */
 	--primary: var(--md-sys-color-primary);
 	--on-primary: var(--md-sys-color-on-primary);
 	--primary-container: var(--md-sys-color-primary-container);
@@ -106,24 +106,24 @@
 	--inverse-on-surface: var(--md-sys-color-inverse-on-surface);
 	--error: var(--md-sys-color-error);
 
-	/* Interaction state layers */
+	/* interaction state layers */
 	--state-hover: 8%;
 	--state-focus: 10%;
 	--state-pressed: 10%;
 
-	/* Status roles: not part of the M3 scheme, used by the Instatus badge */
+	/* status roles: not part of the m3 scheme, used by the instatus badge */
 	--status-up: #6dd58c;
 	--status-warning: #f7c76b;
 	--status-down: var(--error);
 
-	/* Glass surfaces: product direction, tinted from the M3 surface roles */
+	/* glass surfaces: product direction, tinted from the m3 surface roles */
 	--glass: color-mix(in srgb, var(--sc-high) 55%, transparent);
 	--glass-line: color-mix(in srgb, var(--on-surface) 12%, transparent);
 
-	/* Softer primary container for large accent surfaces */
+	/* softer primary container for large accent surfaces */
 	--primary-container-soft: color-mix(in srgb, var(--primary-container) 35%, var(--surface));
 
-	/* Media mattes: match the baked-in backgrounds of the Discord screenshots */
+	/* media mattes: match the baked-in backgrounds of the discord screenshots */
 	--media-matte: #04050c;
 	--media-frame: #000000;
 
@@ -162,7 +162,7 @@ body {
 	background: var(--surface);
 	color: var(--on-surface);
 	font: 400 1rem/1.6 var(--font);
-	font-variation-settings: "ROND" 100;
+	/* font-variation-settings: "ROND" 100; */
 	-webkit-font-smoothing: antialiased;
 }
 
@@ -182,7 +182,7 @@ true {
 
 	&::before {
 		-webkit-text-stroke: 0.5rem var(--md-sys-color-on-primary);
-		/* Must be thicker than the 8px stroke above */
+		/* has to be thicker than the 8px stroke above */
 		z-index: -1;
 	}
 }
@@ -324,7 +324,7 @@ h2 {
 	height: 24px;
 }
 
-/* Top app bar */
+/* top app bar */
 .site-header {
 	position: sticky;
 	top: 0;
@@ -409,7 +409,7 @@ h2 {
 	display: none;
 }
 
-/* Buttons: glass base (product direction) with M3 color roles. */
+/* buttons: glass base (product direction) with m3 color roles. */
 .btn,
 .chip {
 	position: relative;
@@ -465,7 +465,7 @@ h2 {
 	}
 }
 
-/* Size and shape modifiers */
+/* size and shape modifiers */
 .btn--nobg {
 	background: transparent;
 	border-color: transparent;
@@ -492,7 +492,7 @@ h2 {
 	font-size: 14px;
 }
 
-/* Design type: filled */
+/* design type: filled */
 .btn--filled {
 	background: var(--primary);
 	color: var(--on-primary);
@@ -507,7 +507,7 @@ h2 {
 	font-size: 20px;
 }
 
-/* External-link affordance: appears beside the label on hover/focus */
+/* external-link affordance: shows up beside the label on hover/focus */
 .ext-icon {
 	flex: none;
 	width: 0;
@@ -524,7 +524,7 @@ h2 {
 	opacity: 1;
 }
 
-/* Chips: filter chips */
+/* chips: filter chips */
 .chip {
 	height: 32px;
 	padding: 0 1rem;
@@ -572,7 +572,7 @@ h2 {
 	}
 }
 
-/* Hero */
+/* hero */
 .hero {
 	display: grid;
 	grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
@@ -676,7 +676,7 @@ h2 {
 	}
 }
 
-/* Discord chat mock: the one memorable object */
+/* discord chat mock: the one memorable object */
 .chat {
 	--d-bg: #000;
 	--d-embed: #0f0f10;
@@ -886,7 +886,7 @@ h2 {
 	visibility: visible;
 }
 
-/* In Discord examples */
+/* in discord examples */
 .examples {
 	margin-top: 24px;
 	padding: 2rem;
@@ -907,6 +907,7 @@ h2 {
 		padding: 1.5rem;
 		background: var(--media-frame);
 		border-radius: var(--r-lg);
+		cursor: zoom-in;
 	}
 
 	figcaption {
@@ -926,7 +927,7 @@ h2 {
 		columns: 1;
 	}
 
-	/* Targets the 7th element and everything after it */
+	/* targets the 7th element and everything after it */
 	.examples > .example:nth-child(6) {
 		mask-image: linear-gradient(to bottom, black 30%, transparent 100%);
 	}
@@ -940,7 +941,206 @@ h2 {
 	}
 }
 
-/* Features: bento, tiles vary in size and tone */
+/* image lightbox: click any example image to view it full size */
+/* scroll lock, kept until the fade-out ends so nothing shifts while closing */
+html.lightbox-open {
+	overflow: hidden;
+
+	/* give back the width the scrollbar took so the page doesn't shift */
+	body {
+		padding-right: var(--scrollbar-width, 0px);
+	}
+}
+
+.lightbox {
+	inset: 0;
+	width: 100%;
+	height: 100%;
+	max-width: none;
+	max-height: none;
+	margin: 0;
+	padding: clamp(1rem, 4vw, 2.5rem);
+	border: 0;
+	background: transparent;
+	place-items: center;
+	opacity: 0;
+	transition: opacity .2s var(--ease), display .2s allow-discrete, overlay .2s allow-discrete;
+
+	&[open] {
+		display: grid;
+		opacity: 1;
+	}
+
+	&::backdrop {
+		background: rgb(10 6 4 / 0);
+		backdrop-filter: blur(0);
+		transition: background-color .2s var(--ease), backdrop-filter .2s var(--ease);
+	}
+
+	&[open]::backdrop {
+		background: rgb(10 6 4 / .82);
+		backdrop-filter: blur(4px);
+	}
+}
+
+@starting-style {
+	.lightbox[open] {
+		opacity: 0;
+	}
+
+	.lightbox[open]::backdrop {
+		background: rgb(10 6 4 / 0);
+		backdrop-filter: blur(0);
+	}
+}
+
+.lightbox-image {
+	max-width: 92vw;
+	max-height: 86vh;
+	padding: 1.5rem;
+	border-radius: var(--r-lg);
+	background: var(--media-frame);
+	box-shadow: 0 24px 80px rgb(0 0 0 / .55);
+}
+
+.lightbox-close {
+	position: absolute;
+	top: 1rem;
+	right: 1rem;
+}
+
+#servers {
+	text-align: center;
+	margin-top: 2vh;
+	margin-bottom: 25vh;
+
+	.lead {
+		margin: auto auto -1.5rem;
+	}
+}
+
+.server-marquee {
+	display: grid;
+	gap: 12px;
+	margin-top: 40px;
+}
+
+.server-row {
+	min-width: 0;
+	max-width: 100%;
+	overflow: hidden;
+	overflow-x: clip;
+	overflow-y: visible;
+	padding-block: 1rem;
+	margin-block: -1rem;
+	-webkit-mask-image: linear-gradient(to right, transparent, #000 8%, #000 92%, transparent);
+	mask-image: linear-gradient(to right, transparent, #000 8%, #000 92%, transparent);
+
+	&:hover .server-track,
+	&:focus-within .server-track {
+		animation-play-state: paused;
+	}
+
+	&:hover {
+		z-index: 1;
+	}
+}
+
+.server-track {
+	display: flex;
+	flex-wrap: wrap;
+	width: max-content;
+
+	>li {
+		flex: none;
+		margin-right: 12px;
+	}
+
+	/* js repeats the pills and only then turns the row into a marquee */
+	&[data-ready] {
+		flex-wrap: nowrap;
+		animation: server-scroll var(--marquee-duration, 40s) linear infinite;
+	}
+}
+
+.server-row--reverse .server-track {
+	animation-direction: reverse;
+}
+
+@keyframes server-scroll {
+	to {
+		transform: translateX(var(--marquee-shift, -50%));
+	}
+}
+
+.server-pill {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.75rem;
+	padding: 0.4rem 1.4rem 0.4rem 0.4rem;
+	border: 1px solid color-mix(in srgb, var(--outline-variant) 55%, transparent);
+	border-radius: var(--r-full);
+	background: var(--sc-low);
+	color: var(--on-surface-variant);
+	font-weight: 500;
+	white-space: nowrap;
+	transition: color .2s ease, background .2s ease, border-color .2s ease, box-shadow .3s ease;
+
+	&:hover {
+		border-color: color-mix(in srgb, var(--brand, var(--primary)) 60%, transparent);
+		background: var(--sc);
+		color: var(--on-surface);
+		box-shadow: 0 0 28px -8px var(--brand, var(--primary));
+	}
+}
+
+.server-avatar {
+	display: grid;
+	place-items: center;
+	flex: none;
+	width: 40px;
+	height: 40px;
+	border-radius: 50%;
+	background: color-mix(in srgb, var(--brand, var(--primary)) 20%, var(--surface));
+	color: var(--brand, var(--primary));
+	font-size: 0.8rem;
+	font-weight: 700;
+	letter-spacing: 0.01em;
+
+	img {
+		width: 100%;
+		height: 100%;
+		border-radius: 50%;
+		object-fit: cover;
+	}
+}
+
+.server-name {
+	font-size: 1rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.server-row {
+		overflow: visible;
+		-webkit-mask-image: none;
+		mask-image: none;
+	}
+
+	.server-track[data-ready] {
+		flex-wrap: wrap;
+		animation: none;
+	}
+
+	.server-track>li {
+		margin: 6px 12px 6px 0;
+
+		&[data-clone] {
+			display: none;
+		}
+	}
+}
+
+/* features: bento, tiles vary in size and tone */
 .bento {
 	display: grid;
 	grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -1046,7 +1246,7 @@ h2 {
 	}
 }
 
-/* Commands */
+/* commands */
 .command-toolbar {
 	display: flex;
 	flex-wrap: wrap;
@@ -1160,7 +1360,7 @@ h2 {
 	font-variant-numeric: tabular-nums;
 }
 
-/* Setup */
+/* setup */
 .setup {
 	display: grid;
 	grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
@@ -1245,7 +1445,7 @@ h2 {
 	font-size: 1rem;
 }
 
-/* FAQ */
+/* faq */
 .faq-list {
 	margin-top: 32px;
 	background: var(--sc-low);
@@ -1314,7 +1514,7 @@ details {
 	}
 }
 
-/* CTA: one contained surface, mirrors the hero tile */
+/* cta: one contained surface, mirrors the hero tile */
 .cta {
 	display: flex;
 	flex-wrap: wrap;
@@ -1390,7 +1590,7 @@ details {
 	}
 } 
 
-/* Instatus status badge */
+/* instatus status badge */
 .status-badge {
 	position: fixed;
 	bottom: 16px;

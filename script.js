@@ -206,7 +206,7 @@
 		"death-effects": "Double brackets look up a page on the configured wiki.",
 		"template-stub": "Curly brackets search the Template namespace.",
 		"media-gallery": "ALT shows the caption of the image from the gallery on the wiki page.",
-		"setup-panel": "The setup panel can be run via /setup. It is used for admins as a dashboard to manage its settings.",
+		"setup-panel": "The setup panel can be run via /panel. It is used for admins as a dashboard to manage its settings.",
 	};
 
 	$$(".examples .example img").forEach((image) => {

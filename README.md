@@ -19,5 +19,5 @@ npx serve .
 
 ## Links
 
-- Bot source: <https://github.com/conecorpwiki/wikiguy>
+- Bot source: <https://github.com/4wiki/4wiki>
 - Add to Discord: <https://discord.com/oauth2/authorize?client_id=1472272697798037524>

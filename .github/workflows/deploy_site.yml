@@ -21,6 +21,11 @@ jobs:
       - name: Checkout code
         uses: actions/checkout@v4
 
+      - name: Mirror assets for legacy /web URLs
+        run: |
+          mkdir -p web
+          cp -R assets web/assets
+
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:

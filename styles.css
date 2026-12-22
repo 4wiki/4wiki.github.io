@@ -22,66 +22,66 @@
 	font-display: swap;
 }
 
-/* 4wiki color system: material 3 dark scheme.
-   seed #d2691e (autumn orange), schemeContent, standard contrast.
-   roles come from material color utilities; components use roles, not literals. */
+/* 4wiki color system: material 3 dark scheme, purple.
+   the primary sits at oklch hue 300; roles keep their m3 tonal relationships.
+   components use roles, not literals. */
 :root {
 	color-scheme: dark;
 
 	/* accent roles */
-	--md-sys-color-primary: #ffb68d;
-	--md-sys-color-on-primary: #532200;
-	--md-sys-color-primary-container: #df7328;
-	--md-sys-color-on-primary-container: #381500;
-	--md-sys-color-secondary: #fbb892;
-	--md-sys-color-on-secondary: #4e250a;
-	--md-sys-color-secondary-container: #693b1e;
-	--md-sys-color-on-secondary-container: #e7a782;
-	--md-sys-color-tertiary: #c9cd4b;
-	--md-sys-color-on-tertiary: #313300;
-	--md-sys-color-tertiary-container: #929612;
-	--md-sys-color-on-tertiary-container: #202100;
+	--md-sys-color-primary: #d2bbff;
+	--md-sys-color-on-primary: #392657;
+	--md-sys-color-primary-container: #a57be7;
+	--md-sys-color-on-primary-container: #26183b;
+	--md-sys-color-secondary: #d3bcfe;
+	--md-sys-color-on-secondary: #382851;
+	--md-sys-color-secondary-container: #503e6c;
+	--md-sys-color-on-secondary-container: #c1aaea;
+	--md-sys-color-tertiary: #ffa7c1;
+	--md-sys-color-on-tertiary: #4b1f2e;
+	--md-sys-color-tertiary-container: #d1678a;
+	--md-sys-color-on-tertiary-container: #33131e;
 	--md-sys-color-error: #ffb4ab;
 	--md-sys-color-on-error: #690005;
 	--md-sys-color-error-container: #93000a;
 	--md-sys-color-on-error-container: #ffdad6;
 
 	/* surface roles */
-	--md-sys-color-background: #1b110c;
-	--md-sys-color-on-background: #f2dfd5;
-	--md-sys-color-surface: #1b110c;
-	--md-sys-color-on-surface: #f2dfd5;
-	--md-sys-color-surface-variant: #564338;
-	--md-sys-color-on-surface-variant: #ddc1b3;
-	--md-sys-color-surface-dim: #1b110c;
-	--md-sys-color-surface-bright: #433730;
-	--md-sys-color-surface-container-lowest: #150c07;
-	--md-sys-color-surface-container-low: #231914;
-	--md-sys-color-surface-container: #281d18;
-	--md-sys-color-surface-container-high: #332822;
-	--md-sys-color-surface-container-highest: #3e322c;
-	--md-sys-color-outline: #a58c7f;
-	--md-sys-color-outline-variant: #564338;
-	--md-sys-color-inverse-surface: #f2dfd5;
-	--md-sys-color-inverse-on-surface: #3a2e28;
-	--md-sys-color-inverse-primary: #9a4600;
+	--md-sys-color-background: #15121b;
+	--md-sys-color-on-background: #e5e0f3;
+	--md-sys-color-surface: #15121b;
+	--md-sys-color-on-surface: #e5e0f3;
+	--md-sys-color-surface-variant: #4a4457;
+	--md-sys-color-on-surface-variant: #cac3de;
+	--md-sys-color-surface-dim: #15121b;
+	--md-sys-color-surface-bright: #3c3743;
+	--md-sys-color-surface-container-lowest: #100c15;
+	--md-sys-color-surface-container-low: #1c1a23;
+	--md-sys-color-surface-container: #201e28;
+	--md-sys-color-surface-container-high: #2c2933;
+	--md-sys-color-surface-container-highest: #36333e;
+	--md-sys-color-outline: #958ea6;
+	--md-sys-color-outline-variant: #4a4457;
+	--md-sys-color-inverse-surface: #e5e0f3;
+	--md-sys-color-inverse-on-surface: #322f3a;
+	--md-sys-color-inverse-primary: #6e4da0;
 	--md-sys-color-shadow: #000000;
 	--md-sys-color-scrim: #000000;
-	--md-sys-color-surface-tint: #ffb68d;
+	--md-sys-color-surface-tint: #d2bbff;
 
 	/* fixed accent roles */
-	--md-sys-color-primary-fixed: #ffdbc9;
-	--md-sys-color-primary-fixed-dim: #ffb68d;
-	--md-sys-color-on-primary-fixed: #321200;
-	--md-sys-color-on-primary-fixed-variant: #763400;
-	--md-sys-color-secondary-fixed: #ffdbc9;
-	--md-sys-color-secondary-fixed-dim: #fbb892;
-	--md-sys-color-on-secondary-fixed: #321200;
-	--md-sys-color-on-secondary-fixed-variant: #693b1e;
-	--md-sys-color-tertiary-fixed: #e5ea64;
-	--md-sys-color-tertiary-fixed-dim: #c9cd4b;
-	--md-sys-color-on-tertiary-fixed: #1c1d00;
-	--md-sys-color-on-tertiary-fixed-variant: #484a00;
+	--md-sys-color-primary-fixed: #e7deff;
+	--md-sys-color-primary-fixed-dim: #d2bbff;
+	--md-sys-color-on-primary-fixed: #211534;
+	--md-sys-color-on-primary-fixed-variant: #533a7b;
+	--md-sys-color-secondary-fixed: #e7deff;
+	--md-sys-color-secondary-fixed-dim: #d3bcfe;
+	--md-sys-color-on-secondary-fixed: #211534;
+	--md-sys-color-on-secondary-fixed-variant: #503e6c;
+	--md-sys-color-tertiary-fixed: #ffd3df;
+	--md-sys-color-tertiary-fixed-dim: #ffa7c1;
+	--md-sys-color-on-tertiary-fixed: #2d101a;
+	--md-sys-color-on-tertiary-fixed-variant: #6b3043;
 
 	/* short aliases used across this stylesheet */
 	--primary: var(--md-sys-color-primary);
@@ -353,6 +353,12 @@ h2 {
 		pointer-events: auto;
 		transition: background-color 200ms var(--ease);
 	}
+
+	.header-watermark {
+		width: auto!important;
+		max-width: 100%;
+		height: 32px;
+	}
 }
 
 .brand {
@@ -360,6 +366,9 @@ h2 {
 	font-weight: 700;
 	letter-spacing: -0.03em;
 	color: var(--primary);
+	display: flex;
+	justify-content: center;
+	align-items: center;
 }
 
 .brand--footer {
@@ -972,13 +981,13 @@ html.lightbox-open {
 	}
 
 	&::backdrop {
-		background: rgb(10 6 4 / 0);
+		background: rgb(16 12 21 / 0);
 		backdrop-filter: blur(0);
 		transition: background-color .2s var(--ease), backdrop-filter .2s var(--ease);
 	}
 
 	&[open]::backdrop {
-		background: rgb(10 6 4 / .82);
+		background: rgb(16 12 21 / .82);
 		backdrop-filter: blur(4px);
 	}
 }
@@ -989,7 +998,7 @@ html.lightbox-open {
 	}
 
 	.lightbox[open]::backdrop {
-		background: rgb(10 6 4 / 0);
+		background: rgb(16 12 21 / 0);
 		backdrop-filter: blur(0);
 	}
 }

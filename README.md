@@ -3,6 +3,8 @@
 Static site for 4wiki, the Discord wiki bot for CONECORP wikis.
 
 - `index.html` - page structure and content
+- `privacy.html` - privacy policy
+- `terms.html` - terms of service
 - `styles.css` - Material 3 tokens, layout and components
 - `script.js` - navigation, scrollspy and command filtering
 - `assets/fonts/AlloVariable.woff2` - Allo display font

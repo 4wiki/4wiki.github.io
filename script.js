@@ -414,7 +414,8 @@
 		{ name: "Cookie Entertainment", href: "https://discord.gg/cookie-entertainment-566672512919011348", brand: "#4aa8ff", icon: "assets/images/servers/cookie.webp" },
 		{ name: "Fisch Official Wiki", href: "https://discord.gg/fischwiki", brand: "#d4d4d4", icon: "assets/images/servers/fisch.webp" },
 		{ name: "tagging.wiki", href: "https://discord.gg/vXZ54WR7fp", brand: "#a97bf5", icon: "assets/images/servers/tagging.webp" },
-		{ name: "Official DOORS Wiki", href: "https://dsc.gg/doorswiki", brand: "#5865f2", icon: "assets/images/servers/doors.webp" }
+		{ name: "Official DOORS Wiki", href: "https://dsc.gg/doorswiki", brand: "#5865f2", icon: "assets/images/servers/doors.webp" },
+		{ name: "Something Community Will Happen", href: "https://discord.gg/HbGJazBq9u", brand: "#5865f2", icon: "assets/images/servers/something-community-will-happen.png" }
 	];
 
 	const serverTracks = $$("[data-server-track]");
